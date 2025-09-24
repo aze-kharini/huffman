@@ -1,0 +1,19 @@
+digraph {
+	139817051674848 [label=1.0 fillcolor=white fixedSize=true fontname=Helvetica fontsize=20 height=0.5 margin=0.05 shape=circle style=filled width=0.5]
+	139817042247504 [label="l
+0.4" fillcolor=white fixedSize=true fontname=Helvetica fontsize=20 height=0.5 margin=0.05 shape=circle style=filled width=0.5]
+	139817051674848 -> 139817042247504 [label=0 fontname=Helvetica fontsize=20]
+	139817041823408 [label=0.6 fillcolor=white fixedSize=true fontname=Helvetica fontsize=20 height=0.5 margin=0.05 shape=circle style=filled width=0.5]
+	139817042247648 [label="e
+0.2" fillcolor=white fixedSize=true fontname=Helvetica fontsize=20 height=0.5 margin=0.05 shape=circle style=filled width=0.5]
+	139817041823408 -> 139817042247648 [label=10 fontname=Helvetica fontsize=20]
+	139817041822832 [label=0.4 fillcolor=white fixedSize=true fontname=Helvetica fontsize=20 height=0.5 margin=0.05 shape=circle style=filled width=0.5]
+	139817053470112 [label="H
+0.2" fillcolor=white fixedSize=true fontname=Helvetica fontsize=20 height=0.5 margin=0.05 shape=circle style=filled width=0.5]
+	139817041822832 -> 139817053470112 [label=110 fontname=Helvetica fontsize=20]
+	139817042247072 [label="o
+0.2" fillcolor=white fixedSize=true fontname=Helvetica fontsize=20 height=0.5 margin=0.05 shape=circle style=filled width=0.5]
+	139817041822832 -> 139817042247072 [label=111 fontname=Helvetica fontsize=20]
+	139817041823408 -> 139817041822832 [label=11 fontname=Helvetica fontsize=20]
+	139817051674848 -> 139817041823408 [label=1 fontname=Helvetica fontsize=20]
+}
